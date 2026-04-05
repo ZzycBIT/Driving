@@ -1,0 +1,221 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Alpamayo-R1 Experiment Data Schema",
+  "description": "Defines the input/output contract for every training/evaluation sample in the Alpamayo-R1 experiment pipeline. All trajectories are in the ego-centric local frame at t0.",
+  "version": "1.0.0",
+
+  "coordinate_system": {
+    "name": "ego_t0",
+    "description": "Local ego-vehicle frame at reference time t0. Origin at ego position at t0, orientation aligned with ego heading at t0.",
+    "axes": {
+      "x": "forward (longitudinal)",
+      "y": "left (lateral)",
+      "z": "up (vertical)"
+    },
+    "transform": "xyz_local = R_t0^{-1} @ (xyz_world - xyz_t0)"
+  },
+
+  "temporal": {
+    "frequency_hz": 10,
+    "dt_s": 0.1,
+    "history_steps": 16,
+    "history_duration_s": 1.6,
+    "future_steps": 64,
+    "future_duration_s": 6.4
+  },
+
+  "sample": {
+    "type": "object",
+    "required": ["sample_token", "scene_id", "timestamp_us", "inputs", "outputs"],
+    "properties": {
+
+      "sample_token": {
+        "type": "string",
+        "description": "nuScenes sample token — primary key for aligning with nuScenes-QA"
+      },
+      "scene_id": {
+        "type": "string",
+        "description": "nuScenes scene identifier (used for train/val/test split to prevent data leakage)"
+      },
+      "timestamp_us": {
+        "type": "integer",
+        "description": "Reference time t0 in microseconds"
+      },
+
+      "inputs": {
+        "type": "object",
+        "properties": {
+
+          "image_frames": {
+            "shape": ["N_cameras", "num_frames", 3, "H", "W"],
+            "dtype": "uint8",
+            "description": "Multi-camera images. Default: N_cameras=4 (cross_left, front_wide, cross_right, front_tele), num_frames=4 (t0-0.3s to t0 at 10Hz). Pixel values in [0, 255].",
+            "cameras": {
+              "camera_cross_left_120fov":  {"index": 0, "fov": "120°"},
+              "camera_front_wide_120fov":  {"index": 1, "fov": "120°"},
+              "camera_cross_right_120fov": {"index": 2, "fov": "120°"},
+              "camera_front_tele_30fov":   {"index": 6, "fov": "30°"}
+            }
+          },
+
+          "camera_indices": {
+            "shape": ["N_cameras"],
+            "dtype": "int64",
+            "description": "Camera ID for each camera in image_frames. Default sorted order: [0, 1, 2, 6]."
+          },
+
+          "ego_history_xyz": {
+            "shape": [1, 1, 16, 3],
+            "dtype": "float32",
+            "unit": "meters",
+            "coord": "ego_t0",
+            "description": "Ego position history. 16 steps at 10Hz = 1.6s. Last step (index 15) is t0, which is all zeros by definition."
+          },
+
+          "ego_history_rot": {
+            "shape": [1, 1, 16, 3, 3],
+            "dtype": "float32",
+            "coord": "ego_t0",
+            "description": "Ego rotation (SO(3) matrix) history. 16 steps. Last step is identity."
+          },
+
+          "relative_timestamps": {
+            "shape": ["N_cameras", "num_frames"],
+            "dtype": "float32",
+            "unit": "seconds",
+            "description": "Relative timestamps for each camera frame, computed as (abs_ts - min_ts) * 1e-6."
+          },
+
+          "absolute_timestamps": {
+            "shape": ["N_cameras", "num_frames"],
+            "dtype": "int64",
+            "unit": "microseconds",
+            "description": "Absolute timestamps for each camera frame."
+          },
+
+          "semantic_slots": {
+            "description": "Structured semantic slots extracted from nuScenes-QA. Added in Step B. During baseline (Step C.5), this field is absent or all 'unknown'/0.",
+            "type": "object",
+            "properties": {
+              "rule": {
+                "type": "object",
+                "properties": {
+                  "traffic_light": {
+                    "type": "string",
+                    "enum": ["red", "yellow", "green", "unknown"],
+                    "default": "unknown",
+                    "description": "DROPPED in v1.0 — 0% coverage in nuScenes-QA. Always 'unknown'. Reserved for future data sources."
+                  },
+                  "stop_required": {
+                    "type": "integer",
+                    "enum": [0, 1],
+                    "default": 0,
+                    "description": "Whether ego vehicle must stop (e.g. stop sign, red light)."
+                  },
+                  "speed_intent": {
+                    "type": "string",
+                    "enum": ["keep", "slow_down", "accelerate", "unknown"],
+                    "default": "unknown",
+                    "description": "Intended speed behavior derived from context."
+                  },
+                  "yield_required": {
+                    "type": "integer",
+                    "enum": [0, 1],
+                    "default": 0,
+                    "description": "Whether ego must yield to other road users."
+                  }
+                }
+              },
+              "interaction": {
+                "type": "object",
+                "properties": {
+                  "focus_object_type": {
+                    "type": "string",
+                    "enum": ["car", "ped", "cyc", "none"],
+                    "default": "none",
+                    "description": "Type of the most safety-critical object near ego."
+                  },
+                  "focus_relation": {
+                    "type": "string",
+                    "enum": ["front", "crossing", "left", "right", "unknown"],
+                    "default": "unknown",
+                    "description": "Spatial relation of the focus object to ego."
+                  },
+                  "has_vru_risk": {
+                    "type": "integer",
+                    "enum": [0, 1],
+                    "default": 0,
+                    "description": "Whether a Vulnerable Road User (pedestrian/cyclist) poses collision risk."
+                  }
+                }
+              },
+              "lane": {
+                "type": "object",
+                "properties": {
+                  "lane_intent": {
+                    "type": "string",
+                    "enum": ["keep", "left_change", "right_change", "unknown"],
+                    "default": "unknown",
+                    "description": "DROPPED in v1.0 — 0% coverage in nuScenes-QA. Always 'unknown'. Reserved for future trajectory/map analysis."
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+
+      "outputs": {
+        "type": "object",
+        "description": "Ground-truth control sequences and derived trajectory. The model predicts (acceleration, curvature); trajectory is reconstructed via unicycle kinematics.",
+        "properties": {
+
+          "action": {
+            "shape": [64, 2],
+            "dtype": "float32",
+            "description": "Normalized control sequence. dim 0 = acceleration, dim 1 = curvature. Normalized by (value - mean) / std before feeding to model.",
+            "channels": {
+              "0_acceleration": {
+                "unit": "m/s²",
+                "raw_range": [-9.8, 9.8],
+                "normalization": {"mean": 0.0, "std": 1.0}
+              },
+              "1_curvature": {
+                "unit": "rad/m",
+                "raw_range": [-0.2, 0.2],
+                "normalization": {"mean": 0.0, "std": 1.0}
+              }
+            }
+          },
+
+          "trajectory_xyz": {
+            "shape": [64, 3],
+            "dtype": "float32",
+            "unit": "meters",
+            "coord": "ego_t0",
+            "description": "Ground-truth future trajectory positions (derived from action via unicycle kinematics). 64 steps at 10Hz = 6.4s."
+          },
+
+          "trajectory_rot": {
+            "shape": [64, 3, 3],
+            "dtype": "float32",
+            "coord": "ego_t0",
+            "description": "Ground-truth future trajectory rotations (SO(3) matrices)."
+          }
+        }
+      }
+    }
+  },
+
+  "nuscenes_qa_raw": {
+    "description": "Raw nuScenes-QA format for reference. Each JSON file contains an array of QA pairs keyed by sample_token.",
+    "fields": {
+      "split": "train | val",
+      "sample_token": "string — links to nuScenes sample",
+      "question": "string — natural language question",
+      "answer": "string — natural language answer",
+      "num_hop": "int — reasoning hops (0=direct, 1+=multi-hop)",
+      "template_type": "string — question category (exist, count, object, status, comparison, ...)"
+    }
+  }
+}

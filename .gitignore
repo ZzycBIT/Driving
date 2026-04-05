@@ -214,3 +214,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+ar1_venv/
+outputs/
+notebooks/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*:Zone.Identifier
+outputs/

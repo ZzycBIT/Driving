@@ -1,0 +1,7 @@
+{
+  "slot": "rule.traffic_light",
+  "num_sampled": 0,
+  "num_total_non_default": 0,
+  "instructions": "For each sample below, verify if the extracted slot_value is correct by checking against the nuScenes visualization or annotations. Mark each as 'correct' or 'incorrect' and note the reason.",
+  "samples": []
+}

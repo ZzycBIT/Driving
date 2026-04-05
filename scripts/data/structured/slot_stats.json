@@ -1,0 +1,54 @@
+{
+  "total_samples": 34117,
+  "split_counts": {
+    "train": 28106,
+    "val": 3007,
+    "test": 3004
+  },
+  "slot_distributions": {
+    "interaction.focus_object_type": {
+      "ped": 6473,
+      "none": 14342,
+      "car": 10744,
+      "cyc": 2558
+    },
+    "interaction.focus_relation": {
+      "front": 13375,
+      "unknown": 14342,
+      "back": 6400
+    },
+    "interaction.has_vru_risk": {
+      "0": 31323,
+      "1": 2794
+    },
+    "lane.lane_intent": {
+      "unknown": 34117
+    },
+    "rule.speed_intent": {
+      "unknown": 23473,
+      "slow_down": 4326,
+      "keep": 6318
+    },
+    "rule.stop_required": {
+      "0": 31193,
+      "1": 2924
+    },
+    "rule.traffic_light": {
+      "unknown": 34117
+    },
+    "rule.yield_required": {
+      "1": 4960,
+      "0": 29157
+    }
+  },
+  "coverage": {
+    "interaction.focus_object_type": 0.5796,
+    "interaction.focus_relation": 0.5796,
+    "interaction.has_vru_risk": 0.0819,
+    "lane.lane_intent": 0.0,
+    "rule.speed_intent": 0.312,
+    "rule.stop_required": 0.0857,
+    "rule.traffic_light": 0.0,
+    "rule.yield_required": 0.1454
+  }
+}

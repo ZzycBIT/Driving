@@ -1,0 +1,6227 @@
+{
+  "slot": "rule.speed_intent",
+  "num_sampled": 200,
+  "num_total_non_default": 10644,
+  "instructions": "For each sample below, verify if the extracted slot_value is correct by checking against the nuScenes visualization or annotations. Mark each as 'correct' or 'incorrect' and note the reason.",
+  "samples": [
+    {
+      "sample_token": "806011e8a7114eca971fd0f6b95bcd4b",
+      "scene_name": "scene-0102",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 12,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 1,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "4523fb98c35940f1a47555072262965d",
+      "scene_name": "scene-0275",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 3
+        }
+      }
+    },
+    {
+      "sample_token": "87e52fd5dabd4c1fa075f42c0a89e72e",
+      "scene_name": "scene-0332",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "cyc",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "96d3fd0839b94350891372918976a52e",
+      "scene_name": "scene-0315",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 3,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "147218211c964f0e8824f0505b79428d",
+      "scene_name": "scene-0188",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "cyc",
+          "focus_relation": "back",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [
+          "bicycle",
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "cyc": 4
+        }
+      }
+    },
+    {
+      "sample_token": "afd69e21023b4cdfa9afb1314c8863ab",
+      "scene_name": "scene-0863",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 6,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "d557b9adf90b44b0b128ceb13e23e386",
+      "scene_name": "scene-0332",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 19,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 2
+        }
+      }
+    },
+    {
+      "sample_token": "1309b0946c9e465f8540a9630cc50e78",
+      "scene_name": "scene-1091",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "ed78cff4a4e846b6acd1c960d102ebe6",
+      "scene_name": "scene-0902",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "27fb1580a2154ed980333554e2678dcf",
+      "scene_name": "scene-0523",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 3
+        }
+      }
+    },
+    {
+      "sample_token": "8f4096bc26d74655b9b743cf553c213c",
+      "scene_name": "scene-0425",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "f055ca374b734821b9c9bd1b1e540844",
+      "scene_name": "scene-0518",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 6,
+          "cyc": 2
+        }
+      }
+    },
+    {
+      "sample_token": "20f8b0b750344382a9b0abcf151a3e7a",
+      "scene_name": "scene-0888",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 4
+        }
+      }
+    },
+    {
+      "sample_token": "0125501a6c9d4109be548027954d4654",
+      "scene_name": "scene-0804",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 5,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "450aa933c39b435d88bad461ea87de84",
+      "scene_name": "scene-0224",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 14,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 12
+        }
+      }
+    },
+    {
+      "sample_token": "4905ad5170934d099eb18fafc48ca6e4",
+      "scene_name": "scene-0856",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 19,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 3,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "a6d09980c24140f8866b07c2be47c594",
+      "scene_name": "scene-0461",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 23,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 10
+        }
+      }
+    },
+    {
+      "sample_token": "e9871a63711b450cb9430dc42946a5e0",
+      "scene_name": "scene-0172",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 16
+        }
+      }
+    },
+    {
+      "sample_token": "4e0da79152b34c8e8c630e874e5734cf",
+      "scene_name": "scene-0515",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 9,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 10
+        }
+      }
+    },
+    {
+      "sample_token": "9170849f05474641bb3129d0f595cf3b",
+      "scene_name": "scene-0123",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 2
+        }
+      }
+    },
+    {
+      "sample_token": "c20e3480fd2f43e8a47f560431819193",
+      "scene_name": "scene-0761",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 9,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "646e12da832a423c835bc7ee30c20c40",
+      "scene_name": "scene-0199",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 16
+        }
+      }
+    },
+    {
+      "sample_token": "7a8272865e4b4337a4b10a283f2fb0d9",
+      "scene_name": "scene-0771",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "3c5dc073548047f3b422c604dc474050",
+      "scene_name": "scene-0390",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 8
+        }
+      }
+    },
+    {
+      "sample_token": "c92cfce5b00a42e6934399026a9a5db0",
+      "scene_name": "scene-0375",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 13
+        }
+      }
+    },
+    {
+      "sample_token": "866db839074541a0a2169aac91f15c58",
+      "scene_name": "scene-0820",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 6
+        }
+      }
+    },
+    {
+      "sample_token": "8366b5125ac945f3b93153cfa39f1677",
+      "scene_name": "scene-0757",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 20
+        }
+      }
+    },
+    {
+      "sample_token": "02a1a8cde1a24549ab6eb3d89751ad44",
+      "scene_name": "scene-0599",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 3,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 3
+        }
+      }
+    },
+    {
+      "sample_token": "17d4c42103af4608a0d58cfbc2fbc849",
+      "scene_name": "scene-0565",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 14,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 3,
+        "num_objects_near": 4,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 3
+        }
+      }
+    },
+    {
+      "sample_token": "fbbad6309f1543f78634e49c50dfb779",
+      "scene_name": "scene-0100",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "cyc",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "b285e88bcfe943ae9d5a398f11bff413",
+      "scene_name": "scene-0797",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 14,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 9
+        }
+      }
+    },
+    {
+      "sample_token": "223483bae52c429fb4991be49e2bd6e1",
+      "scene_name": "scene-0957",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 4,
+        "num_objects_near": 5,
+        "vru_types": [
+          "motorcycle"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "690d40ee0e4e4ecab1854cb58bea0895",
+      "scene_name": "scene-1008",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 10
+        }
+      }
+    },
+    {
+      "sample_token": "e720c7cf542244c78513610d296f0c4a",
+      "scene_name": "scene-0792",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "f71601fd11b54eb3a5a8a70b55132b9c",
+      "scene_name": "scene-1096",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 5
+        }
+      }
+    },
+    {
+      "sample_token": "878d522a487944cab3352a236b4d35d9",
+      "scene_name": "scene-0872",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 3
+        }
+      }
+    },
+    {
+      "sample_token": "b1b330a6fc98407eb43f9034f2095b63",
+      "scene_name": "scene-0559",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 10
+        }
+      }
+    },
+    {
+      "sample_token": "8d0056105aba403e80493a6d07b7e350",
+      "scene_name": "scene-0670",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 16
+        }
+      }
+    },
+    {
+      "sample_token": "bad8a002637046178fe0f8216e5bc355",
+      "scene_name": "scene-0757",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 28,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "698c65d75cfe47dda3692220a7f1e04b",
+      "scene_name": "scene-0697",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 6,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 2
+        }
+      }
+    },
+    {
+      "sample_token": "af1b60ce78fd4c6a9cd3259070ab9c52",
+      "scene_name": "scene-0737",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 0
+        }
+      }
+    },
+    {
+      "sample_token": "77c68f8314dd4fb1b95ac3288ced3bee",
+      "scene_name": "scene-1006",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "169f13023afb47f882bfb68cfb5d27ba",
+      "scene_name": "scene-0219",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 4,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 6
+        }
+      }
+    },
+    {
+      "sample_token": "e4b9aabea56e479bb15f44e1da906383",
+      "scene_name": "scene-0999",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 25,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 9
+        }
+      }
+    },
+    {
+      "sample_token": "5560b4eacfe54b1fba1364ab9458c11d",
+      "scene_name": "scene-0004",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 12,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "1a2beb30f34247c79283f07128ebdab7",
+      "scene_name": "scene-0009",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 3,
+        "num_objects_near": 4,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "16447ed1c18c405b9f172f9b08832a13",
+      "scene_name": "scene-0988",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "cyc",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 3,
+        "num_objects_near": 3,
+        "vru_types": [
+          "bicycle",
+          "motorcycle",
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 20
+        }
+      }
+    },
+    {
+      "sample_token": "ce29d207a98c45aba528ee859a4eaa32",
+      "scene_name": "scene-0865",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "8920e4fabd9e49e696d0d49300bcebc3",
+      "scene_name": "scene-0587",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 6,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "8c6960f75a7f401392448123f5f0bc0c",
+      "scene_name": "scene-0206",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 2
+        }
+      }
+    },
+    {
+      "sample_token": "4838177576dd4abcace292b4b6df7580",
+      "scene_name": "scene-1020",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 9,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 8
+        }
+      }
+    },
+    {
+      "sample_token": "670bae1076e64d4e89252f2a3e1ba6d4",
+      "scene_name": "scene-0041",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 2
+        }
+      }
+    },
+    {
+      "sample_token": "376a38d93590497dacc45570ffc3e225",
+      "scene_name": "scene-0284",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 12,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 3
+        }
+      }
+    },
+    {
+      "sample_token": "c428be7e072c4c2489b90a6dcefcae4c",
+      "scene_name": "scene-0968",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 14,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 1
+        }
+      }
+    },
+    {
+      "sample_token": "dcfb892032764971923645d7722bea82",
+      "scene_name": "scene-0121",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 6,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "505a51e59d0443479c8c320f9a14ed0a",
+      "scene_name": "scene-0263",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "97eed236e67143d4a8f8d59306117fd9",
+      "scene_name": "scene-0534",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "442d1845be554fc49b9ee04c70492b29",
+      "scene_name": "scene-0094",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "9febea5a0e73433abc0d6a8b9702553a",
+      "scene_name": "scene-0518",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 5,
+        "vru_types": [
+          "motorcycle",
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "2ad89c93f3be4838aebe2131b01ba4b9",
+      "scene_name": "scene-0990",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "f53d39f481cc4261bf9f77f34df6e0e5",
+      "scene_name": "scene-0968",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 12,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 15,
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "bcdc6f14985c4fb98c9b1698a2d58076",
+      "scene_name": "scene-0746",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 4,
+        "num_objects_near": 4,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 6
+        }
+      }
+    },
+    {
+      "sample_token": "ada1306e76e14815a85d0ba3569e8a18",
+      "scene_name": "scene-0213",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 11
+        }
+      }
+    },
+    {
+      "sample_token": "6c64ed464c0d404bbd6c8a5c621f5dcf",
+      "scene_name": "scene-0767",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "e5a9a1fbd0724dd69a64d21c30f6c34e",
+      "scene_name": "scene-0687",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 16
+        }
+      }
+    },
+    {
+      "sample_token": "323f08db9d5a425fa23b96611cf4854d",
+      "scene_name": "scene-0535",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "a1132af9a8ab4c429deefe0adbe3c7a9",
+      "scene_name": "scene-0570",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "87f44136bbe542b6a89bfe9ef7ed1afd",
+      "scene_name": "scene-0922",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "5cd33fd0dd794f2cb9b549ee13124c14",
+      "scene_name": "scene-0863",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "bicycle"
+        ],
+        "moving_counts": {
+          "ped": 7
+        }
+      }
+    },
+    {
+      "sample_token": "08230092a33b4202be479c0bbab7ca67",
+      "scene_name": "scene-0302",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 21,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 8,
+          "car": 8
+        }
+      }
+    },
+    {
+      "sample_token": "3ed23b7226644923bc7a68b64e36eb77",
+      "scene_name": "scene-0884",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 9,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "b1e4fb756521459da814aea7ba00e6d6",
+      "scene_name": "scene-0006",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "7e80e5aeff714cef8620880f9b9c76fb",
+      "scene_name": "scene-0672",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 6
+        }
+      }
+    },
+    {
+      "sample_token": "4431300b603c43b79d0851231e007fe5",
+      "scene_name": "scene-0370",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 7,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "7248cfeedb554bfe92bfbe67a5a5f941",
+      "scene_name": "scene-0545",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "e50b488783c649dd9e9cfc5f98ff46fc",
+      "scene_name": "scene-0983",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 25,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 3,
+        "num_objects_near": 4,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "fd71b71fecb54612877674d436f2bd26",
+      "scene_name": "scene-0253",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 6,
+          "cyc": 6
+        }
+      }
+    },
+    {
+      "sample_token": "437a2f7788d2451e91b8446b40ff38a9",
+      "scene_name": "scene-0504",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 0
+        }
+      }
+    },
+    {
+      "sample_token": "492f800aaab249e1bda4f4ae8990e164",
+      "scene_name": "scene-0060",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 5,
+        "vru_types": [
+          "motorcycle",
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 6
+        }
+      }
+    },
+    {
+      "sample_token": "fbff7ee940e1425d996d82c163e78472",
+      "scene_name": "scene-1052",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 3,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "bc867fdd08ad43cdb7f52ff9e32ddcae",
+      "scene_name": "scene-0597",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4,
+          "ped": 2
+        }
+      }
+    },
+    {
+      "sample_token": "2014950f1b9d468b87bed3ae849c254b",
+      "scene_name": "scene-0894",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 16
+        }
+      }
+    },
+    {
+      "sample_token": "82857c98b5cd44a28570748e8390f1bf",
+      "scene_name": "scene-0150",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 19,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 10
+        }
+      }
+    },
+    {
+      "sample_token": "04a68574c56746b3a2c5610ed79005c5",
+      "scene_name": "scene-0256",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "fee3c7fe8b28463ea6510d6ca0d5de23",
+      "scene_name": "scene-0981",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 9
+        }
+      }
+    },
+    {
+      "sample_token": "c1ee345d1c0940c0837b2f8851c67830",
+      "scene_name": "scene-0254",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "bebe8c776d8f4d3aa23bac3f85a25014",
+      "scene_name": "scene-0173",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 1,
+          "ped": 0
+        }
+      }
+    },
+    {
+      "sample_token": "a9f7830efde247b5964d76cf114e40a3",
+      "scene_name": "scene-0236",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 3
+        }
+      }
+    },
+    {
+      "sample_token": "65b5ecda2c414def893c68c240914434",
+      "scene_name": "scene-1084",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 6,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 4
+        }
+      }
+    },
+    {
+      "sample_token": "abccb4eda68e441d893861429fdd5605",
+      "scene_name": "scene-0094",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 21,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 6
+        }
+      }
+    },
+    {
+      "sample_token": "ad8f696239d542a39b35d540c0e8f116",
+      "scene_name": "scene-0297",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "cyc": 1,
+          "car": 0
+        }
+      }
+    },
+    {
+      "sample_token": "8596f837529c47089822720c8c8b6c4c",
+      "scene_name": "scene-0238",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 6
+        }
+      }
+    },
+    {
+      "sample_token": "c2fb4f8c19c24d9e939c9ca24eaaf875",
+      "scene_name": "scene-0127",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "b58468bede76466aa930983808b6ad29",
+      "scene_name": "scene-0556",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 3
+        }
+      }
+    },
+    {
+      "sample_token": "b7907c6f85d545589144f3e817b6c286",
+      "scene_name": "scene-0589",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 21,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 20
+        }
+      }
+    },
+    {
+      "sample_token": "cbb5d40b7a994e5aaaabff56484121cd",
+      "scene_name": "scene-0882",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "514298d7123e48a8abcad00c663546fe",
+      "scene_name": "scene-0902",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "13eddb1b8bbb401389f131ad7eafa30b",
+      "scene_name": "scene-0375",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "a45fd987b1084d7e8f15a098714c4255",
+      "scene_name": "scene-0300",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 9
+        }
+      }
+    },
+    {
+      "sample_token": "c281f944b0734921b7da198c6c0aecc1",
+      "scene_name": "scene-0704",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "390ef6a07f3c4fc0a849697fd8e15da1",
+      "scene_name": "scene-1045",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "6c9ad4d2b6084ccea4a7aff96cb9eef0",
+      "scene_name": "scene-0331",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 2
+        }
+      }
+    },
+    {
+      "sample_token": "4e237101f6284da7a84ac9fbe3efa23f",
+      "scene_name": "scene-1096",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 2
+        }
+      }
+    },
+    {
+      "sample_token": "537382570dee4993af3043c62de98aab",
+      "scene_name": "scene-0747",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 24,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 11
+        }
+      }
+    },
+    {
+      "sample_token": "4dace430a2204e6886e893d6b06a2b03",
+      "scene_name": "scene-0517",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 3,
+        "num_objects_near": 4,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "550eea84a6cd45f999241c3a168758b7",
+      "scene_name": "scene-0068",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "de3f70f6cf2e41058b12c62514c73040",
+      "scene_name": "scene-0372",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 7
+        }
+      }
+    },
+    {
+      "sample_token": "e73386a5a57f46daa6c4aa57d6af6b33",
+      "scene_name": "scene-0254",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 24,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 0
+        }
+      }
+    },
+    {
+      "sample_token": "b64ae3ec081d4a45b17ff6d8bd0bc955",
+      "scene_name": "scene-0647",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 7
+        }
+      }
+    },
+    {
+      "sample_token": "2412896d250c4bf3a5c4d9f8e9def516",
+      "scene_name": "scene-0431",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 26,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 1
+        }
+      }
+    },
+    {
+      "sample_token": "5b77f438091b4d00a74d333ef2fe9033",
+      "scene_name": "scene-1077",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 12
+        }
+      }
+    },
+    {
+      "sample_token": "49f27ad456f147ad9c2f2f447382d8da",
+      "scene_name": "scene-0695",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "4687c93cca6e4135ac78d549c286f393",
+      "scene_name": "scene-0020",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [
+          "bicycle",
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 8
+        }
+      }
+    },
+    {
+      "sample_token": "797c00f623e74a2a86207b89359e0f48",
+      "scene_name": "scene-0381",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 14,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "fd6cb4e868754b55becb8e85579b4f74",
+      "scene_name": "scene-0784",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 3,
+        "num_objects_near": 6,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "5f6050a68ace4a8aab7554203cbdbed9",
+      "scene_name": "scene-0305",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 3,
+        "num_objects_near": 4,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 8
+        }
+      }
+    },
+    {
+      "sample_token": "05101786c31b48838bb1dff7053eb71e",
+      "scene_name": "scene-0921",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 3,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "2b57ad636e8d40368e8aaa34598a0ee5",
+      "scene_name": "scene-0643",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 3,
+        "num_objects_near": 5,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "aea45ea8b76a4a338717e6526afe6f79",
+      "scene_name": "scene-0684",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 8
+        }
+      }
+    },
+    {
+      "sample_token": "17fbf47e54dd4342ae0179f7c361859e",
+      "scene_name": "scene-0544",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "d1d1c00d83e246b6ab25099c561d20c1",
+      "scene_name": "scene-1020",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 3,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 4
+        }
+      }
+    },
+    {
+      "sample_token": "91c4ae0bbd064a309e1cb1dc273fb1a1",
+      "scene_name": "scene-0888",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 5
+        }
+      }
+    },
+    {
+      "sample_token": "599a18f58a534717bc1b52d1ddc49a8f",
+      "scene_name": "scene-0914",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "3a2d32632ede4fc981291996f23aec5a",
+      "scene_name": "scene-0225",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "eb1e3181e5434704946388e9c893a9e8",
+      "scene_name": "scene-0357",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "eca39e7ebf7c41a69df8c5f091380411",
+      "scene_name": "scene-0162",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "3c752b1747e7498c956dc5f4a47add19",
+      "scene_name": "scene-0799",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "e7076f06bea44e239d2ffb8b39509818",
+      "scene_name": "scene-1101",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 3
+        }
+      }
+    },
+    {
+      "sample_token": "0b85d9e800934ea6a4d03156d6856e9d",
+      "scene_name": "scene-0893",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 3,
+        "num_objects_near": 4,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "aafb3cca7c7d4ff0b96191814f9eb2ed",
+      "scene_name": "scene-0053",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "05a38d819af84ccd8a76291422820369",
+      "scene_name": "scene-0035",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 3,
+          "car": 8
+        }
+      }
+    },
+    {
+      "sample_token": "7ee85e5fb6bb49588880c1696a217636",
+      "scene_name": "scene-0474",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 9
+        }
+      }
+    },
+    {
+      "sample_token": "25223c2b65324c21958c93e3cafd5040",
+      "scene_name": "scene-0679",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "7a1c064cb11e47d4812b81ab769a1739",
+      "scene_name": "scene-0517",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 23,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 2
+        }
+      }
+    },
+    {
+      "sample_token": "b8e8ae549ee340698074f155acc0c385",
+      "scene_name": "scene-0568",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 5,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 4,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "6a1602032a0449e9a15300faafe36c47",
+      "scene_name": "scene-0107",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 21,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 9,
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "a1f433020f5c4e0e855d1d66eeefeb42",
+      "scene_name": "scene-0595",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 4,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "132cebbaf3064a749218e52b06993fed",
+      "scene_name": "scene-0385",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 1,
+          "cyc": 0
+        }
+      }
+    },
+    {
+      "sample_token": "c0fb34746c4e42f8b081d7fc579e8fa7",
+      "scene_name": "scene-1003",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 14,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "951845487e694c63af10cca2e2384137",
+      "scene_name": "scene-0023",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 7
+        }
+      }
+    },
+    {
+      "sample_token": "d2d0b060e3f64a348ebf49ea06a920db",
+      "scene_name": "scene-0962",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 3,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "caa4db3df0314ec3a46f76af8b32d8fb",
+      "scene_name": "scene-0568",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 4,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "d7ce31fe964349af8057dd7a60b7b660",
+      "scene_name": "scene-0457",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "34c74f523bf74c9684c38444e3423acc",
+      "scene_name": "scene-0175",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 5
+        }
+      }
+    },
+    {
+      "sample_token": "e72baf92f48d4ab28ccaa6f8e0a1b294",
+      "scene_name": "scene-0366",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "cyc": 0,
+          "ped": 0
+        }
+      }
+    },
+    {
+      "sample_token": "dc331f2defa74cda91bb885e1d505297",
+      "scene_name": "scene-0154",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 19,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 2,
+        "num_objects_near": 6,
+        "vru_types": [
+          "bicycle",
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "ec55283a7cf346758faf11881b865297",
+      "scene_name": "scene-0971",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "2ff1e237db2e4cb6867d6a7426b021c5",
+      "scene_name": "scene-0366",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 26,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "c32317739bb4484d9834a900254f9a69",
+      "scene_name": "scene-0244",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 6,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4
+        }
+      }
+    },
+    {
+      "sample_token": "22ee8385732b48069b0b6e0498d0c370",
+      "scene_name": "scene-0066",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 16
+        }
+      }
+    },
+    {
+      "sample_token": "e6721ccc4ce94b3a9b8402838b784b7a",
+      "scene_name": "scene-0652",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "f7df3a39e0d345cab394b6ac78833af3",
+      "scene_name": "scene-0224",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 13,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 21
+        }
+      }
+    },
+    {
+      "sample_token": "6cb822446a6049969bb99573d579b24d",
+      "scene_name": "scene-0504",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 27,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 1
+        }
+      }
+    },
+    {
+      "sample_token": "7abb05de241b4ae5b931462a88cbdf45",
+      "scene_name": "scene-0790",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "2463d4edf6bc4962bd9f2522ebe7eb08",
+      "scene_name": "scene-0962",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 21,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 3,
+          "ped": 5
+        }
+      }
+    },
+    {
+      "sample_token": "d06697e938a146088b0ff303fc2a9568",
+      "scene_name": "scene-0260",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 12,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 4,
+        "vru_types": [
+          "bicycle",
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "cyc": 7
+        }
+      }
+    },
+    {
+      "sample_token": "03af335b9c4844fb937d7e0950170dd4",
+      "scene_name": "scene-0179",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 4,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 2
+        }
+      }
+    },
+    {
+      "sample_token": "9158622e71f3430fb86b0f728b6f6e9f",
+      "scene_name": "scene-0289",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "e1375f37410e4fb4902dbb8caf567891",
+      "scene_name": "scene-0369",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 3,
+        "num_objects_near": 4,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "e154fa0b72ef4a428a17b76e5a8cba6c",
+      "scene_name": "scene-0428",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 12,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "cyc": 8
+        }
+      }
+    },
+    {
+      "sample_token": "c7a7f008219c4e01ad3f8694b06ba2fd",
+      "scene_name": "scene-0286",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 5
+        }
+      }
+    },
+    {
+      "sample_token": "b7cfc4d1da7648f2bd57c6e583bd10df",
+      "scene_name": "scene-1108",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 21,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 2
+        }
+      }
+    },
+    {
+      "sample_token": "b22d96f379144a45b16c6610df84de61",
+      "scene_name": "scene-0154",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 12,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 6
+        }
+      }
+    },
+    {
+      "sample_token": "0c361e4fd2da4f5bb2183ffbc33f1830",
+      "scene_name": "scene-1076",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 12,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 4,
+        "vru_types": [
+          "motorcycle"
+        ],
+        "moving_counts": {
+          "ped": 1
+        }
+      }
+    },
+    {
+      "sample_token": "f3eff0c7dcd046db9d836597762a7caf",
+      "scene_name": "scene-0546",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 10
+        }
+      }
+    },
+    {
+      "sample_token": "b4a4fc745d4d49198487f54e9215a094",
+      "scene_name": "scene-0734",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 19,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 6
+        }
+      }
+    },
+    {
+      "sample_token": "090e5ebfdc304e3cb5634db7c172b17a",
+      "scene_name": "scene-0163",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "c042a09f7f3a4585b253e29552117b45",
+      "scene_name": "scene-0873",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 24,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 17
+        }
+      }
+    },
+    {
+      "sample_token": "c210d2a3c65148019cbebe3eef0c9540",
+      "scene_name": "scene-0028",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 1
+        }
+      }
+    },
+    {
+      "sample_token": "fd3748fee4bd48d6a8a35403bfa7ac45",
+      "scene_name": "scene-0302",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 18,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 1
+        }
+      }
+    },
+    {
+      "sample_token": "274c23b561a84aab933bd54637c619a5",
+      "scene_name": "scene-0733",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 3,
+          "ped": 4
+        }
+      }
+    },
+    {
+      "sample_token": "5da45676d8334c2d953c7142618f47c6",
+      "scene_name": "scene-0428",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 11,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "dc749d566b714e1ebd67d10c8260a86b",
+      "scene_name": "scene-0478",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 8,
+          "ped": 6
+        }
+      }
+    },
+    {
+      "sample_token": "193127d9663e413590afbaf52f32d054",
+      "scene_name": "scene-0598",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 3,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "4ffbb8951b9841429bfd3aee39c6a2be",
+      "scene_name": "scene-0559",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 17,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "b8a429d70c164028ba31d8f5b3473672",
+      "scene_name": "scene-0023",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "cyc",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 27,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 4,
+          "ped": 2
+        }
+      }
+    },
+    {
+      "sample_token": "813bf1e6404646c6a67ed202891dea60",
+      "scene_name": "scene-0464",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 19,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 3,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "a03c655f756d463cab7b89bc94d25b6d",
+      "scene_name": "scene-0899",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "cyc",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 20,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 4,
+        "vru_types": [
+          "bicycle",
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "19d280ca4b014d4c8d80d1c7f3c8caab",
+      "scene_name": "scene-0193",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 5,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "f04003ca2db04a0dac9e9addcb22e44a",
+      "scene_name": "scene-0374",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 9
+        }
+      }
+    },
+    {
+      "sample_token": "c7b9a85a08b74d0c92acea997c1e98bd",
+      "scene_name": "scene-0235",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 1
+        }
+      }
+    },
+    {
+      "sample_token": "fe32e1dcd1d34ff9a9feee42c4cf30d4",
+      "scene_name": "scene-0479",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 17
+        }
+      }
+    },
+    {
+      "sample_token": "0ed9620fbaa6444981cb2a96e542632b",
+      "scene_name": "scene-0188",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 10,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 2,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 5
+        }
+      }
+    },
+    {
+      "sample_token": "c0723b10bc8543b997836b004dbd9ed6",
+      "scene_name": "scene-0254",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 1
+        }
+      }
+    },
+    {
+      "sample_token": "81bb589403fd4847be1d5d03ba85bd41",
+      "scene_name": "scene-1073",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "cyc",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 8,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 5,
+        "num_objects_near": 5,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "4410086c2fb440ed996925235dd2d962",
+      "scene_name": "scene-0220",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 1,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 1
+        }
+      }
+    },
+    {
+      "sample_token": "d3fc0ca6f9394d8190774bb2ab7dd718",
+      "scene_name": "scene-0969",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 4,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 2
+        }
+      }
+    },
+    {
+      "sample_token": "0b03409f980d495f8895785ec6963cb6",
+      "scene_name": "scene-0021",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 22,
+        "num_ego_centric_yes": 2,
+        "num_objects_front": 2,
+        "num_objects_near": 3,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "da4e11131fc443f3b2455aadac826e91",
+      "scene_name": "scene-0054",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 2,
+          "cyc": 2
+        }
+      }
+    },
+    {
+      "sample_token": "e5961c7bd3994632afb2be65d1ad6eaa",
+      "scene_name": "scene-0957",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 9,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 3,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 0
+        }
+      }
+    },
+    {
+      "sample_token": "d5d2177cd6c54ed78217836275220164",
+      "scene_name": "scene-0159",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 29,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 8
+        }
+      }
+    },
+    {
+      "sample_token": "fbd3aa2098234fb1869d34d920e16eda",
+      "scene_name": "scene-0016",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 9,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 1,
+        "num_objects_near": 1,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "c6c0299806d544148fce1d42e9d18070",
+      "scene_name": "scene-0182",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 6,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 7
+        }
+      }
+    },
+    {
+      "sample_token": "378d5e91029d490684ccc9f9208b60e0",
+      "scene_name": "scene-0636",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 16,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "car": 8
+        }
+      }
+    },
+    {
+      "sample_token": "8f1dfb1a348a42f4b9c9934da7492a6e",
+      "scene_name": "scene-0519",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 1,
+          "speed_intent": "slow_down",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "car",
+          "focus_relation": "front",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 1,
+        "num_objects_near": 2,
+        "vru_types": [],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "3996ead0680b4688a7d0690f1a1ec544",
+      "scene_name": "scene-0740",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 7,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 3
+        }
+      }
+    },
+    {
+      "sample_token": "f70b116799e24e408348463e9cce0f03",
+      "scene_name": "scene-0575",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 9,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 3,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "ped": 2
+        }
+      }
+    },
+    {
+      "sample_token": "950d6f7fe8ca41538582327bf45afcc1",
+      "scene_name": "scene-0099",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "none",
+          "focus_relation": "unknown",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 26,
+        "num_ego_centric_yes": 0,
+        "num_objects_front": 0,
+        "num_objects_near": 0,
+        "vru_types": [],
+        "moving_counts": {
+          "ped": 5
+        }
+      }
+    },
+    {
+      "sample_token": "e3711ac39df540d3bb6cd22d19653388",
+      "scene_name": "scene-0212",
+      "slot_value": "slow_down",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "slow_down",
+          "yield_required": 1
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "front",
+          "has_vru_risk": 1
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 14,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 3,
+        "num_objects_near": 3,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {}
+      }
+    },
+    {
+      "sample_token": "2f8938a789424ef899987536dd692d63",
+      "scene_name": "scene-0750",
+      "slot_value": "keep",
+      "all_slots": {
+        "rule": {
+          "traffic_light": "unknown",
+          "stop_required": 0,
+          "speed_intent": "keep",
+          "yield_required": 0
+        },
+        "interaction": {
+          "focus_object_type": "ped",
+          "focus_relation": "back",
+          "has_vru_risk": 0
+        },
+        "lane": {
+          "lane_intent": "unknown"
+        }
+      },
+      "evidence": {
+        "num_qa": 15,
+        "num_ego_centric_yes": 1,
+        "num_objects_front": 0,
+        "num_objects_near": 2,
+        "vru_types": [
+          "pedestrian"
+        ],
+        "moving_counts": {
+          "car": 6
+        }
+      }
+    }
+  ]
+}

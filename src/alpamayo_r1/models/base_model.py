@@ -243,6 +243,12 @@ class ReasoningVLAConfig(PretrainedConfig):
         if self.vlm_name_or_path is None:
             return
 
+        # Allow overriding vlm_name_or_path via env var for offline/local usage
+        import os
+        env_vlm_path = os.environ.get("ALPAMAYO_VLM_PATH")
+        if env_vlm_path:
+            self.vlm_name_or_path = env_vlm_path
+
         processor = self._build_processor()
         self.vocab_size = len(processor.tokenizer)
         self.traj_token_start_idx = processor.tokenizer.traj_token_start_idx
@@ -326,13 +332,16 @@ class ReasoningVLA(PreTrainedModel, TrajectoryFusionMixin):
 
     def _build_tokenizer(self, config: ReasoningVLAConfig) -> Any:
         """Build tokenizer with trajectory tokens."""
+        import os
+        vlm_path = os.environ.get("ALPAMAYO_VLM_PATH", config.vlm_name_or_path)
+
         processor_kwargs = {}
         if config.min_pixels is not None:
             processor_kwargs["min_pixels"] = config.min_pixels
         if config.max_pixels is not None:
             processor_kwargs["max_pixels"] = config.max_pixels
 
-        processor = AutoProcessor.from_pretrained(config.vlm_name_or_path, **processor_kwargs)
+        processor = AutoProcessor.from_pretrained(vlm_path, **processor_kwargs)
         tokenizer = processor.tokenizer
 
         if config.traj_vocab_size is not None:
@@ -370,8 +379,10 @@ class ReasoningVLA(PreTrainedModel, TrajectoryFusionMixin):
         Qwen3-VL uses Qwen3VLForConditionalGeneration from transformers.
         See: https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct
         """
+        import os
+        vlm_path = os.environ.get("ALPAMAYO_VLM_PATH", config.vlm_name_or_path)
         vlm_config = Qwen3VLConfig.from_pretrained(
-            config.vlm_name_or_path,
+            vlm_path,
             dtype=config.model_dtype,
             attn_implementation=config.attn_implementation,
         )
@@ -406,11 +417,14 @@ class ReasoningVLA(PreTrainedModel, TrajectoryFusionMixin):
         config: ReasoningVLAConfig,
     ) -> "ReasoningVLA":
         """Load submodules with pretrained submodules and initialize the model."""
+        import os
+        vlm_path = os.environ.get("ALPAMAYO_VLM_PATH", config.vlm_name_or_path)
+
         pretrained_modules = {}
 
         # Load VLM
         vlm = Qwen3VLForConditionalGeneration.from_pretrained(
-            config.vlm_name_or_path,
+            vlm_path,
             dtype=config.model_dtype,
             attn_implementation=config.attn_implementation,
         )

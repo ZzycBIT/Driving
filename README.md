@@ -85,6 +85,105 @@ alpamayo/
 └── uv.lock                              # Locked dependency versions
 ```
 
+## Data Contract (Step A)
+
+> This section defines the input/output contract for the entire experiment pipeline.
+> See [`data_schema.json`](./data_schema.json) for the formal JSON Schema.
+
+### Coordinate System
+
+All trajectories use the **ego-centric local frame at t0** (`ego_t0`):
+
+| Axis | Direction |
+|------|-----------|
+| **x** | Forward (longitudinal) |
+| **y** | Left (lateral) |
+| **z** | Up (vertical) |
+
+The transform from world to local frame is:
+
+```
+xyz_local = R_t0⁻¹ @ (xyz_world - xyz_t0)
+```
+
+where `R_t0` and `xyz_t0` are the ego rotation and position at reference time t0.
+
+### Temporal Convention
+
+| Parameter | Value |
+|-----------|-------|
+| Frequency | 10 Hz |
+| Time step (dt) | 0.1 s |
+| History steps | 16 (1.6 s) |
+| Future steps | **64 (6.4 s)** |
+| History range | [t0 − 1.5s, t0] |
+| Future range | [t0 + 0.1s, t0 + 6.4s] |
+
+### Inputs
+
+#### 1. Multi-Camera Images
+
+4 cameras × 4 frames each, covering t0 − 0.3s to t0:
+
+| Camera | Index | FOV |
+|--------|-------|-----|
+| `camera_cross_left_120fov` | 0 | 120° |
+| `camera_front_wide_120fov` | 1 | 120° |
+| `camera_cross_right_120fov` | 2 | 120° |
+| `camera_front_tele_30fov` | 6 | 30° |
+
+Shape: `(4, 4, 3, H, W)`, dtype: `uint8`, values in [0, 255].
+
+#### 2. Ego History
+
+| Field | Shape | Unit | Notes |
+|-------|-------|------|-------|
+| `ego_history_xyz` | `(1, 1, 16, 3)` | meters | Last step (index 15) is origin = (0,0,0) |
+| `ego_history_rot` | `(1, 1, 16, 3, 3)` | SO(3) | Last step is identity matrix |
+
+#### 3. Structured Semantic Slots (added in Step B)
+
+Extracted from nuScenes-QA, keyed by `sample_token`. Three groups of slots:
+
+**Rule slots:**
+| Slot | Values | Default |
+|------|--------|---------|
+| `traffic_light` | red, yellow, green, unknown | unknown |
+| `stop_required` | 0, 1 | 0 |
+| `speed_intent` | keep, slow_down, accelerate, unknown | unknown |
+| `yield_required` | 0, 1 | 0 |
+
+**Interaction slots:**
+| Slot | Values | Default |
+|------|--------|---------|
+| `focus_object_type` | car, ped, cyc, none | none |
+| `focus_relation` | front, crossing, left, right, unknown | unknown |
+| `has_vru_risk` | 0, 1 | 0 |
+
+**Lane slots:**
+| Slot | Values | Default |
+|------|--------|---------|
+| `lane_intent` | keep, left_change, right_change, unknown | unknown |
+
+### Outputs (Control Sequence)
+
+The model predicts an **action sequence** of shape `(64, 2)`:
+
+| Channel | Meaning | Unit | Raw Range |
+|---------|---------|------|-----------|
+| dim 0 | Longitudinal acceleration | m/s² | [−9.8, 9.8] |
+| dim 1 | Curvature (1/radius) | rad/m | [−0.2, 0.2] |
+
+The trajectory `(64, 3)` in meters is reconstructed from (acceleration, curvature) via the **unicycle kinematic model** (see `UnicycleAccelCurvatureActionSpace.action_to_traj`).
+
+### Alignment with nuScenes
+
+- Each sample is identified by a **`sample_token`** from nuScenes.
+- Train/val/test splits are done **by `scene_id`** (not by sample) to prevent data leakage.
+- nuScenes-QA provides multiple QA pairs per `sample_token`; these are aggregated into the structured semantic slots defined above.
+
+---
+
 ## Troubleshooting
 
 ### Flash Attention issues

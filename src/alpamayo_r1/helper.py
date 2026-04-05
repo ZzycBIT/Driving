@@ -24,6 +24,10 @@ MIN_PIXELS = 163840
 MAX_PIXELS = 196608
 BASE_PROCESSOR_NAME = "Qwen/Qwen3-VL-2B-Instruct"
 
+import os as _os
+if _os.environ.get("ALPAMAYO_PROCESSOR_PATH"):
+    BASE_PROCESSOR_NAME = _os.environ["ALPAMAYO_PROCESSOR_PATH"]
+
 
 def create_message(frames: torch.Tensor):
     """Construct the message using images and cot."""

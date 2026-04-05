@@ -1,0 +1,99 @@
+{
+  "total_samples": 34117,
+  "slots": {
+    "interaction.focus_object_type": {
+      "coverage": 0.5796230618166897,
+      "non_default": 19775,
+      "total": 34117,
+      "distribution": {
+        "ped": 6473,
+        "none": 14342,
+        "car": 10744,
+        "cyc": 2558
+      },
+      "status": "ok"
+    },
+    "interaction.focus_relation": {
+      "coverage": 0.5796230618166897,
+      "non_default": 19775,
+      "total": 34117,
+      "distribution": {
+        "front": 13375,
+        "unknown": 14342,
+        "back": 6400
+      },
+      "status": "ok"
+    },
+    "interaction.has_vru_risk": {
+      "coverage": 0.08189465662279802,
+      "non_default": 2794,
+      "total": 34117,
+      "distribution": {
+        "0": 31323,
+        "1": 2794
+      },
+      "status": "ok"
+    },
+    "lane.lane_intent": {
+      "coverage": 0.0,
+      "non_default": 0,
+      "total": 34117,
+      "distribution": {
+        "unknown": 34117
+      },
+      "status": "drop"
+    },
+    "rule.speed_intent": {
+      "coverage": 0.3119852273060351,
+      "non_default": 10644,
+      "total": 34117,
+      "distribution": {
+        "unknown": 23473,
+        "keep": 6318,
+        "slow_down": 4326
+      },
+      "status": "ok"
+    },
+    "rule.stop_required": {
+      "coverage": 0.08570507371691533,
+      "non_default": 2924,
+      "total": 34117,
+      "distribution": {
+        "0": 31193,
+        "1": 2924
+      },
+      "status": "ok"
+    },
+    "rule.traffic_light": {
+      "coverage": 0.0,
+      "non_default": 0,
+      "total": 34117,
+      "distribution": {
+        "unknown": 34117
+      },
+      "status": "drop"
+    },
+    "rule.yield_required": {
+      "coverage": 0.14538206759093708,
+      "non_default": 4960,
+      "total": 34117,
+      "distribution": {
+        "1": 4960,
+        "0": 29157
+      },
+      "status": "ok"
+    }
+  },
+  "drop_recommendations": [
+    "lane.lane_intent",
+    "rule.traffic_light"
+  ],
+  "keep_recommendations": [
+    "interaction.focus_object_type",
+    "interaction.focus_relation",
+    "interaction.has_vru_risk",
+    "rule.speed_intent",
+    "rule.stop_required",
+    "rule.yield_required"
+  ]
+}
