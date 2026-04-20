@@ -120,6 +120,14 @@ def main():
     parser.add_argument("--nuscenes_root", type=str, required=True)
     parser.add_argument("--index_path", type=str, required=True)
     parser.add_argument("--split", type=str, default="val")
+    parser.add_argument("--time_step", type=float, default=0.1,
+                        help="Dataset time step in seconds (default: 0.1 for 10Hz)")
+    parser.add_argument("--num_frames", type=int, default=4,
+                        help="Camera frames per camera (default: 4)")
+    parser.add_argument("--num_history_steps", type=int, default=16,
+                        help="History steps (default: 16)")
+    parser.add_argument("--num_future_steps", type=int, default=64,
+                        help="Future steps (default: 64)")
     parser.add_argument("--output", type=str, default="baseline_eval_report.json")
     parser.add_argument("--save_predictions", type=str, default="baseline_predictions.pt")
     parser.add_argument("--max_samples", type=int, default=None,
@@ -142,6 +150,10 @@ def main():
         nuscenes_root=args.nuscenes_root,
         index_path=args.index_path,
         split=args.split,
+        time_step=args.time_step,
+        num_frames=args.num_frames,
+        num_history_steps=args.num_history_steps,
+        num_future_steps=args.num_future_steps,
     )
 
     if args.max_samples and args.max_samples < len(dataset):

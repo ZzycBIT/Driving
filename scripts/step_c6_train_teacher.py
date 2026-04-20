@@ -239,9 +239,19 @@ def build_longtail_weights(dataset, factor: float = 2.0):
             w *= factor
         if int(inter.get("has_vru_risk", 0)) == 1:
             w *= factor
-        rel = str(inter.get("focus_relation", "none"))
-        if rel in {"cut_in", "crossing", "merge", "oncoming"}:
+
+        focus_obj = str(inter.get("focus_object_type", "none"))
+        if focus_obj in {"ped", "cyc"}:
             w *= factor
+
+        focus_rel = str(inter.get("focus_relation", "none"))
+        if focus_obj == "car" and focus_rel in {"front", "crossing"}:
+            w *= factor
+
+        speed_intent = str(rule.get("speed_intent", "unknown"))
+        if speed_intent in {"slow_down", "accelerate"}:
+            w *= factor
+
         return w
 
     if subset_idx is None:
@@ -311,11 +321,59 @@ def attach_oracle_targets_to_batch(batch: dict, oracle_map: dict[str, torch.Tens
 
 
 def load_sample_weight_map(json_path: str) -> dict[str, float]:
-    """Load per-sample weights from step_h5_build_hardmine_weights.py output."""
+    """Load per-sample weights from external hard-mining json."""
     if not json_path or not Path(json_path).exists():
         return {}
     data = json.loads(Path(json_path).read_text())
-    return {str(k): float(v) for k, v in data.get("token_to_weight", {}).items()}
+    if "token_to_weight" in data:
+        data = data["token_to_weight"]
+    return {str(k): float(v) for k, v in data.items()}
+
+
+def compute_hard_mining_weights_from_oracle(
+    oracle_npz_path: str,
+    base_weight: float = 1.0,
+    min_weight: float = 1.0,
+    max_weight: float = 6.0,
+    exponent: float = 1.0,
+) -> dict[str, float]:
+    """Build token->weight map from oracle ADEs for Phase B hard mining."""
+    if not oracle_npz_path or not Path(oracle_npz_path).exists():
+        return {}
+
+    data = np.load(oracle_npz_path, allow_pickle=True)
+    if "tokens" not in data or "oracle_ade_full" not in data:
+        raise ValueError(
+            f"Hard-mining oracle npz must contain 'tokens' and 'oracle_ade_full': {oracle_npz_path}"
+        )
+
+    tokens = data["tokens"]
+    ade = np.asarray(data["oracle_ade_full"], dtype=np.float32)
+    if len(tokens) != len(ade):
+        raise ValueError("Hard-mining oracle npz length mismatch between tokens and oracle_ade_full")
+
+    q50 = float(np.quantile(ade, 0.5))
+    q90 = float(np.quantile(ade, 0.9))
+    denom = max(q90 - q50, 1e-6)
+
+    weights = {}
+    for token, err in zip(tokens, ade, strict=False):
+        hard_score = max(float(err) - q50, 0.0) / denom
+        weight = base_weight + hard_score ** exponent
+        weight = min(max(weight, min_weight), max_weight)
+        weights[str(token)] = float(weight)
+    return weights
+
+
+def merge_sample_weight_maps(*weight_maps: dict[str, float]) -> dict[str, float]:
+    """Merge multiple token->weight maps multiplicatively."""
+    merged: dict[str, float] = {}
+    for weight_map in weight_maps:
+        if not weight_map:
+            continue
+        for token, weight in weight_map.items():
+            merged[token] = merged.get(token, 1.0) * float(weight)
+    return merged
 
 
 def build_external_sample_weights(dataset, weight_map: dict[str, float]):
@@ -669,7 +727,15 @@ def main():
     parser.add_argument("--oracle_mix_alpha", type=float, default=0.0,
                         help="Mix ratio for oracle target: target = a*oracle + (1-a)*gt")
     parser.add_argument("--sample_weight_json", type=str, default=None,
-                        help="Path to token->weight json from step_h5_build_hardmine_weights.py")
+                        help="Path to token->weight json for weighted sampling")
+    parser.add_argument("--phaseb_oracle_npz", type=str, default=None,
+                        help="Oracle target npz with oracle_ade_full for Phase B hard mining")
+    parser.add_argument("--phaseb_hard_weight_base", type=float, default=1.0,
+                        help="Base additive weight used by Phase B hard mining")
+    parser.add_argument("--phaseb_hard_weight_max", type=float, default=6.0,
+                        help="Maximum per-sample hard-mining weight")
+    parser.add_argument("--phaseb_hard_weight_exp", type=float, default=1.0,
+                        help="Exponent for Phase B hard-mining score shaping")
     parser.add_argument("--num_frames", type=int, default=4,
                         help="Camera frames per camera (2=current+past, 4=default)")
     parser.add_argument("--max_train_samples", type=int, default=None)
@@ -752,12 +818,29 @@ def main():
         if is_main:
             logger.info(f"Loaded sample weights: {len(sample_weight_map)} from {args.sample_weight_json}")
 
+    phaseb_hard_weight_map = {}
+    if args.phaseb_oracle_npz:
+        phaseb_hard_weight_map = compute_hard_mining_weights_from_oracle(
+            args.phaseb_oracle_npz,
+            base_weight=args.phaseb_hard_weight_base,
+            min_weight=1.0,
+            max_weight=args.phaseb_hard_weight_max,
+            exponent=args.phaseb_hard_weight_exp,
+        )
+        if is_main:
+            logger.info(
+                "Loaded Phase B hard-mining weights: "
+                f"{len(phaseb_hard_weight_map)} from {args.phaseb_oracle_npz}"
+            )
+
+    merged_weight_map = merge_sample_weight_maps(sample_weight_map, phaseb_hard_weight_map)
+
     train_sampler = None
     sampler_weights = None
-    if sample_weight_map:
-        sampler_weights = build_external_sample_weights(train_dataset, sample_weight_map)
+    if merged_weight_map:
+        sampler_weights = build_external_sample_weights(train_dataset, merged_weight_map)
         if sampler_weights is not None and is_main:
-            logger.info("Using external hard-mining sample weights")
+            logger.info("Using merged hard-mining sample weights")
     elif args.longtail_oversample_factor > 1.0:
         sampler_weights = build_longtail_weights(train_dataset, factor=args.longtail_oversample_factor)
         if sampler_weights is not None and is_main:
@@ -861,6 +944,13 @@ def main():
             logger.info(
                 f"Oracle distillation enabled: alpha={args.oracle_mix_alpha:.2f}, "
                 f"oracle_samples={len(oracle_map)}"
+            )
+        if merged_weight_map:
+            weights_arr = np.asarray(list(merged_weight_map.values()), dtype=np.float32)
+            logger.info(
+                "Phase B weighted sampling enabled: "
+                f"count={len(weights_arr)}, mean={weights_arr.mean():.3f}, "
+                f"p90={np.quantile(weights_arr, 0.9):.3f}, max={weights_arr.max():.3f}"
             )
 
     train_history = []

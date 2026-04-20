@@ -169,10 +169,20 @@ def main():
     parser.add_argument("--nuscenes_root", type=str, required=True)
     parser.add_argument("--index_path", type=str, required=True)
     parser.add_argument("--split", type=str, default="val")
+    parser.add_argument("--time_step", type=float, default=0.1,
+                        help="Dataset time step in seconds (default: 0.1 for 10Hz)")
+    parser.add_argument("--num_frames", type=int, default=4,
+                        help="Camera frames per camera (default: 4)")
+    parser.add_argument("--num_history_steps", type=int, default=16,
+                        help="History steps (default: 16)")
+    parser.add_argument("--num_future_steps", type=int, default=64,
+                        help="Future steps (default: 64)")
     parser.add_argument("--output", type=str, default="eval_report.json")
     parser.add_argument("--tag", type=str, default="Model",
                         help="Name tag for report header")
     parser.add_argument("--max_samples", type=int, default=None)
+    parser.add_argument("--start_index", type=int, default=0,
+                        help="Start dataset index for debugging / partial eval")
     parser.add_argument("--num_traj_samples", type=int, default=3)
     parser.add_argument("--gpu", type=int, default=0)
     parser.add_argument("--seed", type=int, default=42)
@@ -187,7 +197,14 @@ def main():
         nuscenes_root=args.nuscenes_root,
         index_path=args.index_path,
         split=args.split,
+        time_step=args.time_step,
+        num_frames=args.num_frames,
+        num_history_steps=args.num_history_steps,
+        num_future_steps=args.num_future_steps,
     )
+    if args.start_index > 0:
+        dataset = Subset(dataset, list(range(args.start_index, len(dataset))))
+        logger.info(f"Skipping first {args.start_index} samples")
     if args.max_samples and args.max_samples < len(dataset):
         dataset = Subset(dataset, list(range(args.max_samples)))
         logger.info(f"Using {args.max_samples} samples")
@@ -210,10 +227,10 @@ def main():
             all_gt_xyz.append(gt)
             all_tokens.append(sample["sample_token"])
         except Exception as e:
-            if i < 3:
+            logger.warning(f"Error on sample {i}: token={getattr(sample, 'get', lambda *_: 'unknown')('sample_token') if 'sample' in locals() else 'unloaded'} err={e}")
+            if i < 3 or args.start_index > 0:
                 import traceback
                 traceback.print_exc()
-            logger.warning(f"Error on sample {i}: {e}")
             errors += 1
 
     elapsed = time.time() - start_time
